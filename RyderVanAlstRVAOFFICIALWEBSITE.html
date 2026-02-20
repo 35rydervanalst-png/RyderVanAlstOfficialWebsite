@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ryder Van Alst | Racing Profile</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;font-family:'Inter',sans-serif;background:#0f0f0f;color:white;}
+  header{padding:60px;text-align:center;background:#111;}
+  header h1{font-family:'Orbitron',sans-serif;font-size:3rem;margin:0;}
+  nav{text-align:center;padding:10px;background:#111;position:sticky;top:0;z-index:1000;}
+  nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;}
+  nav a:hover{color:#00bfff;}
+  section{padding:40px 10%;}
+  h2{border-left:5px solid #00bfff;padding-left:10px;margin-bottom:20px;}
+  .card{background:#1b1b1b;padding:20px;border-radius:10px;margin-bottom:20px;}
+  .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;}
+  .stat-box{background:#141414;padding:15px;text-align:center;border-radius:8px;}
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;}
+  .gallery img{width:100%;border-radius:8px;cursor:pointer;}
+  #lightbox{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.95);z-index:9999;text-align:center;}
+  #lightbox-img{max-width:90%;max-height:80%;margin-top:60px;}
+  #close{position:absolute;top:20px;right:35px;font-size:40px;color:white;cursor:pointer;}
+  .prev,.next{cursor:pointer;position:absolute;top:50%;font-size:50px;color:white;padding:16px;}
+  .prev{left:0;} .next{right:0;}
+  footer{text-align:center;padding:20px;background:#111;margin-top:40px;}
+  a.social{margin-right:15px;color:white;text-decoration:none;font-weight:bold;}
+  a.social:hover{color:#00bfff;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Ryder Van Alst</h1>
+  <p>Sportsman Late Model Driver #35 — Anderson Speedway</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#stats">Stats</a>
+  <a href="#journey">Journey</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#sponsors">Sponsors</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>Hi, I’m Ryder Van Alst — from Anderson, Indiana. I grew up in racing, learning from my dad Greg Van Alst, a 2× CRA Champion and 2023 ARCA Daytona winner. I started racing at 5 in Quarter Midgets, then moved through Dirt Micro Sprints and Legends cars before stepping into Sportsman Late Models in 2024. Every finish, lesson, and pass I make is built from hours of preparation, commitment, and respect.</p>
+    <p>In my Late Model debut in April 2024, I finished 4th and continued to show growth with multiple strong finishes throughout the season. I race to improve every week and bring sponsors along on a journey of consistent results and progress.</p>
+  </div>
+</section>
+
+<section id="stats">
+  <h2>Stats & Consistency</h2>
+  <div class="card stats-grid">
+    <div class="stat-box"><h3>Late Model Points</h3><p>5th in 2025 Anderson Speedway</p></div>
+    <div class="stat-box"><h3>Top 5 Finishes</h3><p>Multiple</p></div>
+    <div class="stat-box"><h3>Top 10 Finishes</h3><p>15+</p></div>
+    <div class="stat-box"><h3>Debut Finish</h3><p>4th</p></div>
+    <div class="stat-box"><h3>Racing Since</h3><p>Age 5</p></div>
+  </div>
+</section>
+
+<section id="journey">
+  <h2>Racing Journey</h2>
+  <div class="card">
+    <ul>
+      <li>Quarter Midgets – ages 5–10</li>
+      <li>Dirt Micro Sprints – 1 win</li>
+      <li>Legend Cars – ages 11+ at Salem, Indy, Mt. Lawn</li>
+      <li>Sportsman Late Models – debut 2024, competitive results</li>
+    </ul>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Photo Gallery</h2>
+  <div class="gallery">
+    <img src="https://i.imgur.com/LKqup5V.jpeg" alt="Ryder Van Alst Car 1" onclick="openLightbox(0)">
+    <img src="https://i.imgur.com/rkXB3M2.jpeg" alt="Ryder Van Alst Car 2" onclick="openLightbox(1)">
+    <img src="https://i.imgur.com/9XNlAf7.jpeg" alt="Ryder Van Alst Car 3" onclick="openLightbox(2)">
+    <img src="https://i.imgur.com/XW3dqV3.jpeg" alt="Ryder Van Alst Car 4" onclick="openLightbox(3)">
+    <img src="https://i.imgur.com/LUT2pIK.jpeg" alt="Ryder Van Alst Car 5" onclick="openLightbox(4)">
+    <img src="https://i.imgur.com/KMnYVPZ.jpeg" alt="Ryder Van Alst Car 6" onclick="openLightbox(5)">
+    <img src="https://i.imgur.com/vzCKHYb.jpeg" alt="Ryder Van Alst Car 7" onclick="openLightbox(6)">
+    <img src="https://i.imgur.com/gz1fIjC.jpeg" alt="Ryder Van Alst Car 8" onclick="openLightbox(7)">
+    <img src="https://i.imgur.com/Pq40wS7.jpeg" alt="Ryder Van Alst Car 9" onclick="openLightbox(8)">
+    <img src="https://i.imgur.com/IVRKZaO.jpeg" alt="Ryder Van Alst Car 10" onclick="openLightbox(9)">
+    <img src="https://i.imgur.com/EJRXUol.jpeg" alt="Ryder Van Alst Car 11" onclick="openLightbox(10)">
+    <img src="https://i.imgur.com/Anb9Hgh.jpeg" alt="Ryder Van Alst Car 12" onclick="openLightbox(11)">
+  </div>
+</section>
+
+<div id="lightbox">
+  <span id="close" onclick="closeLightbox()">&times;</span>
+  <img id="lightbox-img">
+  <a class="prev" onclick="prevImage()">&#10094;</a>
+  <a class="next" onclick="nextImage()">&#10095;</a>
+</div>
+
+<section id="sponsors">
+  <h2>Partner With Me</h2>
+  <div class="card">
+    <p>Partners get brand exposure at hometown tracks, social media promotion, and community engagement. I represent sponsors professionally on and off the track and work hard to build long-term value with every lap.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="card">
+    <p>Email: <a href="mailto:rydervanalst35rva@gmail.com" style="color:#00bfff;">rydervanalst35rva@gmail.com</a></p>
+    <p>
+      <a class="social" href="https://www.tiktok.com/@rydervanalst35" target="_blank">TikTok</a>
+      <a class="social" href="https://x.com/RyderVanAlst35" target="_blank">X</a>
+      <a class="social" href="https://www.facebook.com/share/1C47KmyYSL/" target="_blank">Facebook</a>
+    </p>
+  </div>
+</section>
+
+<footer>© 2026 Ryder Van Alst | Official Racing Profile</footer>
+
+<script>
+const images = [
+  "https://i.imgur.com/LKqup5V.jpeg",
+  "https://i.imgur.com/rkXB3M2.jpeg",
+  "https://i.imgur.com/9XNlAf7.jpeg",
+  "https://i.imgur.com/XW3dqV3.jpeg",
+  "https://i.imgur.com/LUT2pIK.jpeg",
+  "https://i.imgur.com/KMnYVPZ.jpeg",
+  "https://i.imgur.com/vzCKHYb.jpeg",
+  "https://i.imgur.com/gz1fIjC.jpeg",
+  "https://i.imgur.com/Pq40wS7.jpeg",
+  "https://i.imgur.com/IVRKZaO.jpeg",
+  "https://i.imgur.com/EJRXUol.jpeg",
+  "https://i.imgur.com/Anb9Hgh.jpeg"
+];
+let currentIndex = 0;
+const lightbox = document.getElementById('lightbox');
+const lightImg = document.getElementById('lightbox-img');
+
+function openLightbox(index){
+  currentIndex = index;
+  lightbox.style.display='block';
+  lightImg.src = images[currentIndex];
+}
+
+function closeLightbox(){
+  lightbox.style.display='none';
+}
+
+function nextImage(){
+  currentIndex = (currentIndex + 1) % images.length;
+  lightImg.src = images[currentIndex];
+}
+
+function prevImage(){
+  currentIndex = (currentIndex - 1 + images.length) % images.length;
+  lightImg.src = images[currentIndex];
+}
+</script>
+
+</body>
+</html>
